@@ -1,6 +1,5 @@
-<!-- ============ ANIMATED HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0D1117,50:8B5CF6,100:00FF9D&text=K.%20PRAVEEN%20KUMAR&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Data%20Analyst%20%7C%20AI%20Engineer&descAlignY=60&animation=fadeIn" width="100%"/>
+  <img src="./assets/banner.svg" width="100%" alt="K. Praveen Kumar banner"/>
 </p>
 
 <p align="center">
@@ -16,33 +15,16 @@
 
 ---
 
-<!-- ============ ABOUT + TERMINAL CARD ============ -->
-<table>
-<tr>
-<td width="55%" valign="top">
-
 ## 👨‍💻 About Me
 
 I'm a **B.Tech Data Science student at CMR University, Bengaluru** (2023–2027, CGPA 9.1). I build practical data and AI systems, from analytics dashboards and ML models to RAG assistants and multi-agent workflows.
 
-```yaml
-name:        K. Praveen Kumar
-role:        Data Analyst · AI Developer
-location:    Bengaluru, India
-focus:       RAG · LLM apps · AI agents · analytics
-learning:    Deep Learning · Statistics · Cloud deployment
-goal:        Data Scientist — turn data into decisions
-languages:   English · Telugu · Hindi · Kannada
-```
-
-</td>
-<td width="45%" valign="top">
-
-<img src="https://github-profile-trophy.vercel.app/?username=praveen-pk021&theme=radical&no-frame=true&row=2&column=3&margin-w=12&margin-h=12"/>
-
-</td>
-</tr>
-</table>
+- **Role:** Data Analyst · AI Developer
+- **Location:** Bengaluru, India
+- **Focus:** RAG · LLM apps · AI agents · analytics
+- **Learning:** Deep Learning · Statistics · Cloud deployment
+- **Goal:** Data Scientist, turning data into decisions
+- **Languages:** English · Telugu · Hindi · Kannada
 
 ---
 
@@ -77,92 +59,59 @@ languages:   English · Telugu · Hindi · Kannada
 ## 📊 Skill Levels
 
 ```text
-Python         ██████████████████░░  90%
-SQL            █████████████████░░░  85%
-Pandas / EDA   ██████████████████░░  90%
-Machine Learn  ███████████████░░░░░  75%
-Power BI       ███████████████░░░░░  75%
-RAG / LLMs     ███████████████░░░░░  75%
-Flask / APIs   ███████████████░░░░░  75%
-Git / GitHub   █████████████████░░░  85%
+Python          ██████████████████░░  90%
+SQL             █████████████████░░░  85%
+Pandas / EDA    ██████████████████░░  90%
+Machine Learn   ███████████████░░░░░  75%
+Power BI        ███████████████░░░░░  75%
+RAG / LLMs      ███████████████░░░░░  75%
+Flask / APIs    ███████████████░░░░░  75%
+Git / GitHub    █████████████████░░░  85%
 ```
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### 📊 Retail Sales & Customer Insights Dashboard
 Interactive dashboard analyzing **100K+ Brazilian e-commerce orders**: sales, retention, product performance and delivery KPIs.
-
 **Stack:** `Python` `SQL` `SQLite` `Streamlit` `Pandas` `Seaborn`
-
-</td>
-<td width="50%" valign="top">
 
 ### 🤖 RAG-Based AI Assistant
 Answers questions from uploaded documents using semantic search over embeddings.
-
 - Chunking at 1000 / 200 overlap for better retrieval
 - Ollama (LLaMA 3.1) embeddings stored in ChromaDB
 - Top-2 semantic retrieval fed to the LLM for grounded answers
 
 **Stack:** `Python` `LangChain` `Ollama` `ChromaDB` `Vector Search`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### 🧠 AI Agent System (Google ADK + MCP)
 Multi-agent system that coordinates specialized agents and connects them to external tools.
-
 - Memory-based workflows across agent interactions
 - Human-in-the-loop decision points
 - Evaluated and debugged agent flows for reliability
 
 **Stack:** `Python` `Google ADK` `MCP` `LLM Integration`
 
-</td>
-<td width="50%" valign="top">
-
 ### 💰 Smart Expense Tracker
 AI-powered expense categorization with monthly insights.
-
 ✔ Auto categorization · ✔ Monthly reports · ✔ PDF & CSV export
 
 **Stack:** `Python` `Flask` `MySQL` `Scikit-Learn` `Pandas`
 
 <a href="https://github.com/praveen-pk021/Expense_Tracker"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github"/></a>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### 📚 AI Study Planner
 Builds prioritized study schedules from deadlines.
-
 ✔ Personalized plans · ✔ Task prioritization · ✔ Progress tracking
 
 **Stack:** `Python` `Flask` `SQLite`
 
 <a href="https://github.com/praveen-pk021/AI_Study_Planner"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github"/></a>
 
-</td>
-<td width="50%" valign="top">
-
 ### 💊 HealTrack
 Smart medicine reminder with notifications and schedule management.
-
 **Stack:** `Python` `Flask` `SQLite` `HTML/CSS`
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -190,7 +139,7 @@ Smart medicine reminder with notifications and schedule management.
 ## 📜 Certifications
 
 <details>
-<summary><b>🤖 AI & Generative AI (click to expand)</b></summary>
+<summary><b>🤖 AI & Generative AI</b></summary>
 
 - Introduction to Generative AI — Google
 - Prompt Design in Vertex AI — Google
@@ -203,7 +152,7 @@ Smart medicine reminder with notifications and schedule management.
 </details>
 
 <details>
-<summary><b>📊 Data & Analytics (click to expand)</b></summary>
+<summary><b>📊 Data & Analytics</b></summary>
 
 - Data Analysis with Python — IBM SkillsBuild
 - Web Development Fundamentals — IBM
@@ -216,19 +165,11 @@ Smart medicine reminder with notifications and schedule management.
 
 ---
 
-## 📈 GitHub Activity
+## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=praveen-pk021&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=praveen-pk021&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" height="170"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=praveen-pk021&layout=compact&theme=radical&hide_border=true" alt="Top languages" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=praveen-pk021&theme=radical&hide_border=true" alt="Streak" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/praveen-pk021/praveen-pk021/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%"/>
 </p>
 
 <p align="center">
