@@ -1,426 +1,248 @@
-<!-- ======================================================= -->
-<!--                  SHADOW DATA SCIENTIST                  -->
-<!-- ======================================================= -->
-
+<!-- ============ ANIMATED HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0D1117,35:8B5CF6,100:00FF9D&text=K.%20PRAVEEN%20KUMAR&fontColor=ffffff&fontSize=48&fontAlignY=38&animation=fadeIn&desc=DATA%20SCIENCE%20•%20DATA%20ANALYTICS%20•%20AI&descAlignY=60"/>
-</p>
-
-<h1 align="center">⚡ Shadow Data Scientist ⚡</h1>
-
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=25&duration=3500&pause=1000&color=00FF9D&center=true&vCenter=true&width=850&lines=Hi+👋+I'm+Praveen+Kumar;Data+Science+Student;Data+Analytics+Intern;Machine+Learning+Enthusiast;Python+Developer;Building+AI+Projects;Turning+Data+Into+Intelligence"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0D1117,50:8B5CF6,100:00FF9D&text=K.%20PRAVEEN%20KUMAR&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Data%20Analyst%20%7C%20AI%20Engineer&descAlignY=60&animation=fadeIn" width="100%"/>
 </p>
 
 <p align="center">
-
-<a href="https://praveenportfolio.pages.dev/" target="_blank">
-<img src="https://img.shields.io/badge/🌐%20Portfolio-00FF9D?style=for-the-badge&logo=google-chrome&logoColor=black"/>
-</a>
-
-<a href="https://drive.google.com/file/d/1tVAb1DuvkqWmEXdowhKQOt1gR_M3zM3S/view?usp=sharing" target="_blank">
-<img src="https://img.shields.io/badge/📄%20Resume-8B5CF6?style=for-the-badge&logo=googledrive&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/praveen-kumar-a4001a301/" target="_blank">
-<img src="https://img.shields.io/badge/💼%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:praveenkumar2542@gmail.com">
-<img src="https://img.shields.io/badge/📧%20Email-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=00FF9D&center=true&vCenter=true&width=880&lines=%3E+whoami;%3E+Data+Science+%40+CMR+University+%7C+2027;%3E+Building+RAG+apps+and+AI+agents;%3E+Turning+raw+data+into+decisions;%3E+Open+to+Data+Analyst+%2F+DS+roles" alt="Typing animation"/>
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=praveen-pk021&label=Profile%20Views&color=00FF9D&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/praveen-pk021?label=Followers&style=for-the-badge&color=8B5CF6"/>
-<img src="https://img.shields.io/github/stars/praveen-pk021?affiliations=OWNER&style=for-the-badge&color=FFD700"/>
+  <a href="https://praveenportfolio.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-00FF9D?style=for-the-badge&logo=googlechrome&logoColor=black"/></a>
+  <a href="https://drive.google.com/file/d/1tVAb1DuvkqWmEXdowhKQOt1gR_M3zM3S/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-8B5CF6?style=for-the-badge&logo=googledrive&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/praveen-kumar-a4001a301/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:kuruvapraveenkumar2542@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
 
+<!-- ============ ABOUT + TERMINAL CARD ============ -->
 <table>
 <tr>
+<td width="55%" valign="top">
 
-<td width="55%">
+## 👨‍💻 About Me
 
-# 👨‍💻 About Me
+I'm a **B.Tech Data Science student at CMR University, Bengaluru** (2023–2027, CGPA 9.1). I build practical data and AI systems, from analytics dashboards and ML models to RAG assistants and multi-agent workflows.
 
-🎓 **B.Tech CSE (Data Science)**  
-📍 CMR University, Bengaluru
-
-💼 **Data Science Intern**  
-🏢 Prodigy InfoTech
-
-📊 **Data Analytics Intern**  
-🏢 ApexPlanet Software Pvt Ltd
-
-🌱 **Currently Learning**
-
-- Machine Learning
-- Deep Learning
-- Power BI
-- Statistics
-- SQL
-- Data Structures
-
-🎯 **Career Goal**
-
-Become a Data Scientist and build AI-powered products that solve real-world problems.
+```yaml
+name:        K. Praveen Kumar
+role:        Data Analyst · AI Developer
+location:    Bengaluru, India
+focus:       RAG · LLM apps · AI agents · analytics
+learning:    Deep Learning · Statistics · Cloud deployment
+goal:        Data Scientist — turn data into decisions
+languages:   English · Telugu · Hindi · Kannada
+```
 
 </td>
+<td width="45%" valign="top">
 
-<td width="45%">
-
-<img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="100%"/>
+<img src="https://github-profile-trophy.vercel.app/?username=praveen-pk021&theme=radical&no-frame=true&row=2&column=3&margin-w=12&margin-h=12"/>
 
 </td>
-
 </tr>
 </table>
 
 ---
 
-# 🚀 Current Focus
+## 🧰 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,flask,mysql,sqlite,git,github,vscode,linux,postman,jupyter,html,css&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C8CBF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ChromaDB-FFB000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Google%20ADK-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MCP-8B5CF6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+</p>
+
+---
+
+## 📊 Skill Levels
 
 ```text
-🧠 Machine Learning
-
-📊 Data Analytics
-
-📈 Power BI
-
-🐍 Python
-
-💾 SQL
-
-☁️ Cloud Deployment
-
-🤖 AI Applications
-
-📚 Data Structures & Algorithms
+Python         ██████████████████░░  90%
+SQL            █████████████████░░░  85%
+Pandas / EDA   ██████████████████░░  90%
+Machine Learn  ███████████████░░░░░  75%
+Power BI       ███████████████░░░░░  75%
+RAG / LLMs     ███████████████░░░░░  75%
+Flask / APIs   ███████████████░░░░░  75%
+Git / GitHub   █████████████████░░░  85%
 ```
 
 ---
 
-<p align="center">
-
-> 💡 *"Turning Data Into Intelligence, one project at a time."*
-
-</p>
-
----
-
-<!-- ====================================================== -->
-<!--                    TECH STACK                          -->
-<!-- ====================================================== -->
-
-# 🛠 Tech Stack
-
-<div align="center">
-
-### 💻 Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark"/>
-
----
-
-### 📊 Data Analytics & Machine Learning
-
-<p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel"/>
-</p>
-
----
-
-### 🌐 Backend Development
-
-<img src="https://skillicons.dev/icons?i=flask,mysql,sqlite&theme=dark"/>
-
----
-
-### ⚙️ Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman&theme=dark"/>
-
-</div>
-
----
-
-# 📊 Skills Dashboard
-
-| 💡 Skill | 📈 Level |
-|----------|----------|
-| 🐍 Python | █████████░ 90% |
-| 💾 SQL | ████████░░ 85% |
-| 📊 Power BI | ███████░░░ 75% |
-| 📈 Excel | ████████░░ 85% |
-| 🤖 Machine Learning | ███████░░░ 75% |
-| 📉 Data Analysis | █████████░ 90% |
-| 🌐 Flask | ███████░░░ 75% |
-| ⚡ Git & GitHub | ████████░░ 85% |
-
----
-
-# 🎯 What I Work With
-
-<div align="center">
-
-| 🧠 AI & ML | 📊 Analytics | 🌐 Development |
-|------------|--------------|----------------|
-| Machine Learning | Power BI | Flask |
-| Scikit-Learn | Excel | REST APIs |
-| Data Cleaning | SQL | SQLite |
-| Model Building | Data Visualization | MySQL |
-| Predictive Analytics | Dashboard Design | Git & GitHub |
-
-</div>
-
----
-
-# 🚀 Currently Exploring
-
-<div align="center">
-
-🧠 Deep Learning & Neural Networks
-
-📈 Advanced Data Visualization
-
-📊 Statistics for Data Science
-
-☁️ Cloud Deployment
-
-⚡ Data Structures & Algorithms
-
-🤖 AI Applications
-
-</div>
-
----
-
-<p align="center">
-
-### 💚 "Every dataset tells a story — my job is to uncover it."
-
-</p>
-
----
-
-<!-- ====================================================== -->
-<!--                 FEATURED PROJECTS                      -->
-<!-- ====================================================== -->
-
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
-
 <td width="50%" valign="top">
 
-## 💰 Smart Expense Tracker
+### 📊 Retail Sales & Customer Insights Dashboard
+Interactive dashboard analyzing **100K+ Brazilian e-commerce orders**: sales, retention, product performance and delivery KPIs.
 
-### 🤖 AI-powered Expense Categorization
-
-An intelligent expense management system that automatically categorizes expenses using Machine Learning and provides monthly insights.
-
-### ⚙️ Tech Stack
-
-🐍 Python
-
-🌐 Flask
-
-💾 MySQL
-
-🤖 Scikit-Learn
-
-📊 Pandas
-
-### ✨ Features
-
-✔ Automatic Expense Categorization
-
-✔ Monthly Reports
-
-✔ PDF Export
-
-✔ CSV Export
-
-✔ Interactive Dashboard
-
-<br>
-
-<p align="center">
-
-<a href="https://github.com/praveen-pk021/Expense_Tracker">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="YOUR_LIVE_DEMO">
-<img src="https://img.shields.io/badge/Live-Demo-00FF9D?style=for-the-badge"/>
-</a>
-
-</p>
+**Stack:** `Python` `SQL` `SQLite` `Streamlit` `Pandas` `Seaborn`
 
 </td>
-
 <td width="50%" valign="top">
 
-## 💊 HealTrack
+### 🤖 RAG-Based AI Assistant
+Answers questions from uploaded documents using semantic search over embeddings.
 
-### Smart Medicine Reminder
+- Chunking at 1000 / 200 overlap for better retrieval
+- Ollama (LLaMA 3.1) embeddings stored in ChromaDB
+- Top-2 semantic retrieval fed to the LLM for grounded answers
 
-A healthcare application that reminds users to take medicines and helps manage prescriptions.
-
-### ⚙️ Tech Stack
-
-🐍 Python
-
-🌐 Flask
-
-💾 SQLite
-
-📱 HTML/CSS
-
-### ✨ Features
-
-✔ Medicine Reminder
-
-✔ Notifications
-
-✔ Medicine Tracking
-
-✔ Schedule Management
-
-✔ User Authentication
-
-<br>
-
-<p align="center">
-
-<a href="YOUR_GITHUB_LINK">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="YOUR_LIVE_DEMO">
-<img src="https://img.shields.io/badge/Live-Demo-00FF9D?style=for-the-badge"/>
-</a>
-
-</p>
+**Stack:** `Python` `LangChain` `Ollama` `ChromaDB` `Vector Search`
 
 </td>
-
 </tr>
-
 <tr>
-
 <td width="50%" valign="top">
 
-## 📚 AI Study Planner
+### 🧠 AI Agent System (Google ADK + MCP)
+Multi-agent system that coordinates specialized agents and connects them to external tools.
 
-### Personalized Learning Assistant
+- Memory-based workflows across agent interactions
+- Human-in-the-loop decision points
+- Evaluated and debugged agent flows for reliability
 
-An AI-powered planner that creates study schedules based on priorities and deadlines.
-
-### ⚙️ Tech Stack
-
-🐍 Python
-
-🌐 Flask
-
-📊 SQLite
-
-🤖 AI
-
-### ✨ Features
-
-✔ Personalized Study Plans
-
-✔ Task Prioritization
-
-✔ Daily Planner
-
-✔ Progress Tracking
-
-✔ Smart Scheduling
-
-<br>
-
-<p align="center">
-
-<a href="https://github.com/praveen-pk021/AI_Study_Planner">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</p>
+**Stack:** `Python` `Google ADK` `MCP` `LLM Integration`
 
 </td>
-
 <td width="50%" valign="top">
 
-## 📊 Data Analytics Projects
+### 💰 Smart Expense Tracker
+AI-powered expense categorization with monthly insights.
 
-### Data Analysis & Visualization
+✔ Auto categorization · ✔ Monthly reports · ✔ PDF & CSV export
 
-A collection of EDA, dashboards, and visualization projects using Python and Power BI.
+**Stack:** `Python` `Flask` `MySQL` `Scikit-Learn` `Pandas`
 
-### ⚙️ Tech Stack
-
-📊 Power BI
-
-🐍 Python
-
-📈 Pandas
-
-📉 Matplotlib
-
-💾 SQL
-
-### ✨ Features
-
-✔ Exploratory Data Analysis
-
-✔ Interactive Dashboards
-
-✔ Business Insights
-
-✔ Data Cleaning
-
-✔ Visual Reports
-
-<br>
-
-<p align="center">
-
-<a href="YOUR_GITHUB_LINK">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</p>
+<a href="https://github.com/praveen-pk021/Expense_Tracker"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github"/></a>
 
 </td>
-
 </tr>
+<tr>
+<td width="50%" valign="top">
 
+### 📚 AI Study Planner
+Builds prioritized study schedules from deadlines.
+
+✔ Personalized plans · ✔ Task prioritization · ✔ Progress tracking
+
+**Stack:** `Python` `Flask` `SQLite`
+
+<a href="https://github.com/praveen-pk021/AI_Study_Planner"><img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 💊 HealTrack
+Smart medicine reminder with notifications and schedule management.
+
+**Stack:** `Python` `Flask` `SQLite` `HTML/CSS`
+
+</td>
+</tr>
 </table>
 
 ---
 
-# 🌟 Highlighted Achievements
+## 💼 Experience
 
-🏆 **Data Science Intern** — Prodigy InfoTech
+**Data Analytics & Data Science Virtual Internships** · Jul 2026 – Aug 2026
+*Cognifyz IT Solutions · Prodigy InfoTech · ApexPlanet Software Pvt. Ltd.*
 
-🏆 **Data Analytics Intern** — ApexPlanet Software Pvt Ltd
-
-🏆 **Built AI & Data Analytics Projects**
-
-🏆 **Portfolio Website Deployed**
-
-🏆 **Actively Learning Machine Learning & Power BI**
+- Data cleaning, preprocessing and EDA with Python, Pandas and NumPy
+- Predictive modeling with Scikit-learn
+- Visual reports with Matplotlib and Seaborn
 
 ---
+
+## 🏆 Achievements
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HackerRank%20Orchestrate-Rank%20257%20%2F%203062-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google%20Gemini-Student%20Ambassador-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-SBCL%20Programme-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+</p>
+
+---
+
+## 📜 Certifications
+
+<details>
+<summary><b>🤖 AI & Generative AI (click to expand)</b></summary>
+
+- Introduction to Generative AI — Google
+- Prompt Design in Vertex AI — Google
+- Generative AI and Agents — Microsoft
+- AI Foundations — OpenAI
+- Introduction to Model Context Protocol — Claude Academy
+- Claude Code in Action · Claude Code 101 — Claude Academy
+- Advanced Course on Green Skills and AI
+
+</details>
+
+<details>
+<summary><b>📊 Data & Analytics (click to expand)</b></summary>
+
+- Data Analysis with Python — IBM SkillsBuild
+- Web Development Fundamentals — IBM
+- Google Analytics Certification — Google
+- Deloitte Australia Data Analytics Job Simulation — Forage
+- GenAI Powered Data Analytics Job Simulation — Forage
+- SQL Certificate — HackerRank
+
+</details>
+
+---
+
+## 📈 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=praveen-pk021&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=praveen-pk021&layout=compact&theme=radical&hide_border=true" alt="Top languages" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=praveen-pk021&theme=radical&hide_border=true" alt="Streak" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/praveen-pk021/praveen-pk021/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=praveen-pk021&label=Profile%20Views&color=00FF9D&style=for-the-badge"/>
+</p>
+
+---
+
+## 📫 Let's Connect
+
+<p align="center">
+  <a href="https://praveenportfolio.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-00FF9D?style=flat-square&logo=googlechrome&logoColor=black"/></a>
+  <a href="https://www.linkedin.com/in/praveen-kumar-a4001a301/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:kuruvapraveenkumar2542@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+</p>
+
+<p align="center"><i>"Every dataset tells a story. My job is to uncover it."</i></p>
